@@ -1,0 +1,10 @@
+# Include pre-built Flutter web app even though .gitignore ignores web/app
+!web/app
+!web/app/**
+
+# Exclude local development artifacts
+.serverpod/
+.dart_tool/
+build/
+test/
+config/passwords.yaml
